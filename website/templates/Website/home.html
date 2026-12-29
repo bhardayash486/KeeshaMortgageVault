@@ -1,0 +1,195 @@
+{% extends 'layout.html' %}
+
+{% load static %}
+
+{% block title %}
+     Keesha Mortgage Vault - Home
+{% endblock %}
+
+{% block content %}
+
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-7">
+
+                <h1>Find the Right Mortgage <span>For Your Future</span></h1>
+
+                <p class="hero-description">
+                    Explore mortgage options, understand
+                    your affordability and get professional
+                    guidance for your home financing journey.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#mortgage-options" class="btn primary-btn">Explore Mortgage Options</a>
+                    <a href="#consultation" class="btn outline-btn"> Book Consultation</a>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="hero-image-wrapper">
+                    <img src="{% static 'images/home-banner.jpg' %}" alt="Beautiful modern home" class="img-fluid hero-image">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About -->
+<section class="about-section section-padding">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <span class="section-label">About Us</span>
+
+                <h2>Welcome to Keesha Mortgage Vault</h2>
+
+                <p>
+                    Keesha Mortgage Vault is a mortgage
+                    management platform designed to make
+                    mortgage advisory services simpler
+                    and more accessible.
+                </p>
+
+                <p>
+                    We help customers explore mortgage
+                    options, estimate affordability,
+                    book consultations and manage
+                    important financial documents.
+                </p>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="about-highlight">
+                    <h3>Your Goals. Our Guidance.</h3>
+
+                    <p>
+                        Make informed mortgage decisions
+                        with a more organized digital
+                        experience.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services -->
+<section class="services-section section-padding" id="mortgage-options">
+    <div class="container">
+        <div class="text-center section-heading">
+            <span class="section-label">Our Services</span>
+
+            <h2>Explore Our Mortgage Services</h2>
+
+            <p>Discover the tools and support available for your mortgage journey.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Mortgage Options -->
+            <div class="col-md-6 col-lg-3">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-house-door"></i>
+                    </div>
+
+                    <h5>Mortgage Options</h5>
+
+                    <p>
+                        Explore available mortgage
+                        options and understand
+                        different financing choices.
+                    </p>
+
+                    <a href="#mortgage-options">Learn More →</a>
+                </div>
+            </div>
+
+            <!-- Calculator -->
+            <div class="col-md-6 col-lg-3" id="calculator">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-calculator"></i>
+                    </div>
+
+                    <h5>Affordability Calculator</h5>
+
+                    <p>
+                        Estimate your mortgage
+                        affordability and plan
+                        your budget.
+                    </p>
+
+                    <a href="#calculator">Calculate Now →</a>
+                </div>
+            </div>
+
+            <!-- Consultation -->
+            <div class="col-md-6 col-lg-3">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-calendar-check"></i>
+                    </div>
+
+                    <h5>Book Consultation</h5>
+
+                    <p>
+                        Connect with our team
+                        to discuss your mortgage
+                        requirements.
+                    </p>
+
+                    <a href="#consultation">Book Now →</a>
+
+                </div>
+            </div>
+
+            <!-- Documents -->
+            <div class="col-md-6 col-lg-3">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-file-earmark-lock"></i>
+                    </div>
+
+                    <h5>Document Management</h5>
+
+                    <p>
+                        Keep your important
+                        mortgage-related documents
+                        organized.
+                    </p>
+
+                    <a href="#contact">Know More →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Consultation -->
+<section class="consultation-section" id="consultation">
+    <div class="container text-center">
+        <h2>Need Help With Your Mortgage Journey?</h2>
+
+        <p>Connect with our team and discuss your mortgage requirements.</p>
+
+        <a href="#contact" class="btn consultation-btn">Get in Touch</a>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact-section section-padding" id="contact">
+    <div class="container text-center">
+        <span class="section-label">Contact Us</span>
+
+        <h2>Let's Start a Conversation</h2>
+
+        <p>Have questions about our mortgage services? We are here to help.</p>
+
+        <a href="#" class="btn primary-btn">Contact Our Team</a>
+    </div>
+</section>
+
+{% endblock %}

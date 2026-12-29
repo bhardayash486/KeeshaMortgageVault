@@ -1,0 +1,30 @@
+{% load static %}
+<header>
+    <nav class="navbar navbar-expand-lg kmv-navbar fixed-top">
+        <div class="container">
+            <a class="navbar-brand kmv-brand" href="{% url 'home' %}">
+                <span class="brand-icon">
+                    <i class="bi bi-house-heart-fill"></i>
+                </span>
+
+                <span>Keesha <small>Mortgage Vault</small></span>
+            </a>
+
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#kmvMenu" aria-controls="kmvMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="kmvMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"> <a href="{% url 'home' %}" class="nav-link">Home</a> </li>
+                    <li class="nav-item"> <a href="{% url 'home' %}#mortgage-options" class="nav-link">Mortgage Options</a> </li>
+                    <li class="nav-item"> <a href="{% url 'home' %}#calculator" class="nav-link">Affordability Calculator</a> </li>
+                    <li class="nav-item"> <a href="{% url 'home' %}#consultation" class="nav-link">Book a Consultation</a> </li>
+                    <li class="nav-item"> <a href="{% url 'home' %}#contact" class="nav-link">Contact</a> </li>
+
+                    <li class="nav-item ms-lg-3"> <a href="{% url 'home' %}#consultation" class="btn kmv-nav-btn">Get Started</a> </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
