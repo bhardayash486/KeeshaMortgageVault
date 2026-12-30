@@ -19,5 +19,12 @@ from django.urls import path, include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+
     path('', include('website.urls')),
+    path('accounts/', include('customer_accounts.urls')),
+    path('mortgage/', include('mortgage.urls')),
+    path('consultations/', include('consultations.urls')),
+    path('documents/', include('documents.urls')),
+    path('enquiries/', include('enquiries.urls')),
+    path('dashboard/', include('dashboard.urls')),
 ]
